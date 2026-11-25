@@ -135,6 +135,12 @@ def normalize_rsvp_by(raw):
         "december 1 2026": "December 1, 2026",
         "1 dec": "December 1, 2026",
         "1 december": "December 1, 2026",
+        "dec 4": "December 4, 2026",
+        "dec 04": "December 4, 2026",
+        "december 4": "December 4, 2026",
+        "december 4 2026": "December 4, 2026",
+        "4 dec": "December 4, 2026",
+        "4 december": "December 4, 2026",
         "nov 30": "November 30, 2026",
         "november 30": "November 30, 2026",
         "november 30 2026": "November 30, 2026",
@@ -442,14 +448,15 @@ for g in guests:
         link_lines.append(f"================== {section_label(g['section']).upper()} ==================")
         link_lines.append("")
         current_section = g["section"]
+    rsvp_note = g.get("rsvp_by") or ""
     if g["section"] == "NA":
         seat = "Not attending but invite"
     elif g["seat"]:
         seat = f"Table {g['seat']}"
-        if g["section"] == "END":
-            seat += " (Additional · RSVP by Nov 30)"
+        if g["section"] == "END" or rsvp_note:
+            seat += f" (Additional · RSVP by {rsvp_note})" if g["section"] == "END" else f" (RSVP by {rsvp_note})"
     elif g["section"] == "END":
-        seat = "Additional · RSVP by Nov 30 · Table TBD"
+        seat = f"Additional · RSVP by {rsvp_note or 'November 30, 2026'} · Table TBD"
     else:
         seat = "Table TBD"
     link_lines.append(f"{g['num']}. {g['name']}")

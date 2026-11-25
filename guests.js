@@ -138,6 +138,13 @@ const GUESTS = [
   { id: "lahiru-priyadarshana", code: "0xdfd", name: "Lahiru Priyadarshana", table: null },
   { id: "ajith-kumara", code: "0xeec", name: "Ajith Kumara", table: null },
   { id: "weranga-kaweesha", code: "0xeef", name: "Mrs. Weranga Kaweesha", table: null, rsvpBy: "November 30, 2026" },
+  { id: "erandi-arsakularathne-and-son", code: "0xefa", name: "Mrs. Erandi Arsakularathne and Son", table: null, rsvpBy: "December 4, 2026" },
+  { id: "ashen-lahiru", code: "0xefb", name: "Mr. Ashen Lahiru", table: null, rsvpBy: "December 4, 2026" },
+  { id: "tharindu-dilshan", code: "0xefc", name: "Mr. Tharindu Dilshan", table: null, rsvpBy: "December 4, 2026" },
+  { id: "rashan-perera-and-family", code: "0xefd", name: "Mr. Rashan Perera and Family", table: null, rsvpBy: "December 4, 2026" },
+  { id: "nilanthi", code: "0xefe", name: "Mrs. Nilanthi", table: null, rsvpBy: "December 4, 2026" },
+  { id: "viraj", code: "0xeff", name: "Mr. & Mrs. Viraj", table: null, rsvpBy: "December 4, 2026" },
+  { id: "vimarshana", code: "0xfaa", name: "Dr. Vimarshana", table: null, rsvpBy: "December 4, 2026" },
 ];
 
 const TABLE_LABELS = ["C", "R", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18"];

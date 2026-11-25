@@ -5,7 +5,7 @@ Offset n = 42  |  Example: ?guest_0xacf=udara-kavinda
 Check each link, then send the matching one to that guest.
 
 Base site: https://udara75.github.io/wedding/
-Total guests: 132
+Total guests: 139
 
 ================== COUPLE ==================
 
@@ -78,7 +78,7 @@ Total guests: 132
    Link: https://udara75.github.io/wedding/?guest_0xbcc=chalindu-sankalpa
    [ ] Checked   [ ] Sent
 
-10. Mr. Madawa Dilshan
+10. Mr. & Mrs. Madawa Dilshan
    Seat: Table 3
    Code: 0xbcd
    Slug: madawa-dilshan
@@ -375,14 +375,14 @@ Total guests: 132
    [ ] Checked   [ ] Sent
 
 51. Mr. Aruna Edirimanne
-   Seat: Table 6
+   Seat: Table 6 (RSVP by November 30, 2026)
    Code: 0xcdc
    Slug: aruna-edirimanne
    Link: https://udara75.github.io/wedding/?guest_0xcdc=aruna-edirimanne
    [ ] Checked   [ ] Sent
 
 52. Mr. Lakshitha Konara
-   Seat: Table 6
+   Seat: Table 6 (RSVP by November 30, 2026)
    Code: 0xcdd
    Slug: lakshitha-konara
    Link: https://udara75.github.io/wedding/?guest_0xcdd=lakshitha-konara
@@ -951,8 +951,57 @@ Total guests: 132
 ================== ADDITIONAL ==================
 
 132. Mrs. Weranga Kaweesha
-   Seat: Additional · RSVP by Nov 30 · Table TBD
+   Seat: Additional · RSVP by November 30, 2026 · Table TBD
    Code: 0xeef
    Slug: weranga-kaweesha
    Link: https://udara75.github.io/wedding/?guest_0xeef=weranga-kaweesha
+   [ ] Checked   [ ] Sent
+
+133. Mrs. Erandi Arsakularathne and Son
+   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Code: 0xefa
+   Slug: erandi-arsakularathne-and-son
+   Link: https://udara75.github.io/wedding/?guest_0xefa=erandi-arsakularathne-and-son
+   [ ] Checked   [ ] Sent
+
+134. Mr. Ashen Lahiru
+   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Code: 0xefb
+   Slug: ashen-lahiru
+   Link: https://udara75.github.io/wedding/?guest_0xefb=ashen-lahiru
+   [ ] Checked   [ ] Sent
+
+135. Mr. Tharindu Dilshan
+   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Code: 0xefc
+   Slug: tharindu-dilshan
+   Link: https://udara75.github.io/wedding/?guest_0xefc=tharindu-dilshan
+   [ ] Checked   [ ] Sent
+
+136. Mr. Rashan Perera and Family
+   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Code: 0xefd
+   Slug: rashan-perera-and-family
+   Link: https://udara75.github.io/wedding/?guest_0xefd=rashan-perera-and-family
+   [ ] Checked   [ ] Sent
+
+137. Mrs. Nilanthi
+   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Code: 0xefe
+   Slug: nilanthi
+   Link: https://udara75.github.io/wedding/?guest_0xefe=nilanthi
+   [ ] Checked   [ ] Sent
+
+138. Mr. & Mrs. Viraj
+   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Code: 0xeff
+   Slug: viraj
+   Link: https://udara75.github.io/wedding/?guest_0xeff=viraj
+   [ ] Checked   [ ] Sent
+
+139. Dr. Vimarshana
+   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Code: 0xfaa
+   Slug: vimarshana
+   Link: https://udara75.github.io/wedding/?guest_0xfaa=vimarshana
    [ ] Checked   [ ] Sent

@@ -23,7 +23,7 @@ const INVITEES = [
   { id: "guest_0xbca", name: "Mr. Manjula Prabhath" },
   { id: "guest_0xbcb", name: "Mr. & Mrs. Ruwan Nandana" },
   { id: "guest_0xbcc", name: "Mr. & Mrs. Chalindu Sankalpa" },
-  { id: "guest_0xbcd", name: "Mr. Madawa Dilshan" },
+  { id: "guest_0xbcd", name: "Mr. & Mrs. Madawa Dilshan" },
   { id: "guest_0xbce", name: "Mr. Lahiru Chamara" },
   { id: "guest_0xbcf", name: "Mrs. Udari Pabodini" },
   { id: "guest_0xbda", name: "Mr. Naveen Wickramathunga" },
@@ -146,6 +146,13 @@ const INVITEES = [
   { id: "guest_0xdfd", name: "Lahiru Priyadarshana" },
   { id: "guest_0xeec", name: "Ajith Kumara" },
   { id: "guest_0xeef", name: "Mrs. Weranga Kaweesha" },
+  { id: "guest_0xefa", name: "Mrs. Erandi Arsakularathne and Son" },
+  { id: "guest_0xefb", name: "Mr. Ashen Lahiru" },
+  { id: "guest_0xefc", name: "Mr. Tharindu Dilshan" },
+  { id: "guest_0xefd", name: "Mr. Rashan Perera and Family" },
+  { id: "guest_0xefe", name: "Mrs. Nilanthi" },
+  { id: "guest_0xeff", name: "Mr. & Mrs. Viraj" },
+  { id: "guest_0xfaa", name: "Dr. Vimarshana" },
 ];
 
 const HEADERS = [

@@ -19,7 +19,7 @@
 ------------------ Table 3 ------------------
 8. Mr. & Mrs. Ruwan Nandana | 3
 9. Mr. & Mrs. Chalindu Sankalpa | 3
-10. Mr. Madawa Dilshan | 3
+10. Mr. & Mrs. Madawa Dilshan | 3
 11. Mr. Lahiru Chamara | 3
 12. Mrs. Udari Pabodini | 3
 13. Mr. Naveen Wickramathunga | 3
@@ -154,3 +154,10 @@
 
 ------------------ Additional ------------------
 132. Mrs. Weranga Kaweesha | END
+133. Mrs. Erandi Arsakularathne and Son | END | December 4, 2026
+134. Mr. Ashen Lahiru | END | December 4, 2026
+135. Mr. Tharindu Dilshan | END | December 4, 2026
+136. Mr. Rashan Perera and Family | END | December 4, 2026
+137. Mrs. Nilanthi | END | December 4, 2026
+138. Mr. & Mrs. Viraj | END | December 4, 2026
+139. Dr. Vimarshana | END | December 4, 2026
