@@ -128,26 +128,28 @@ function canViewSeatingChart(guest) {
 function renderSeating(guest) {
   if (!seatingSection) return;
 
-  const table = normalizeTableCode(guest && guest.table);
-
-  // No table assigned yet — hide section
-  if (!table) {
+  // No personalized guest — hide seating
+  if (!guest) {
     seatingSection.hidden = true;
     seatingSection.classList.remove("is-locked");
     if (seatingPlan) seatingPlan.hidden = true;
     return;
   }
 
+  const table = normalizeTableCode(guest.table);
   seatingSection.hidden = false;
 
-  // Date lock: only Udara & Shainy before Dec 1, 2026
-  if (!canViewSeatingChart(guest)) {
+  // Before Dec 1 (except couple), or no table assigned yet — show Coming soon
+  if (!canViewSeatingChart(guest) || !table) {
     seatingSection.classList.add("is-locked");
     if (seatingPlan) seatingPlan.hidden = true;
     if (seatingNumber) seatingNumber.textContent = "Coming soon";
     if (seatingNote) {
-      seatingNote.textContent =
-        "Your table number will be available from December 1, 2026.";
+      seatingNote.textContent = !table
+        ? canViewSeatingChart(guest)
+          ? "Your table number will be shared with you soon."
+          : "Your table number will be available from December 1, 2026."
+        : "Your table number will be available from December 1, 2026.";
     }
     return;
   }
