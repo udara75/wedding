@@ -145,6 +145,11 @@ const GUESTS = [
   { id: "nilanthi", code: "0xefe", name: "Mrs. Nilanthi", table: null, rsvpBy: "December 4, 2026" },
   { id: "viraj", code: "0xeff", name: "Mr. & Mrs. Viraj", table: null, rsvpBy: "December 4, 2026" },
   { id: "vimarshana", code: "0xfaa", name: "Dr. Vimarshana", table: null, rsvpBy: "December 4, 2026" },
+  { id: "ranjith-aberathne", code: "0xfab", name: "Mr. & Mrs. Ranjith Aberathne", table: null, rsvpBy: "December 4, 2026" },
+  { id: "upali-bandara", code: "0xfac", name: "Mr. & Mrs. Upali Bandara", table: null, rsvpBy: "December 4, 2026" },
+  { id: "upali-ariyawansha", code: "0xfad", name: "Mr. & Mrs. Upali Ariyawansha", table: null, rsvpBy: "December 4, 2026" },
+  { id: "shammi-fernando", code: "0xfae", name: "Mr. & Mrs. Shammi Fernando", table: null, rsvpBy: "December 4, 2026" },
+  { id: "sheran-fernando", code: "0xfaf", name: "Mr. & Mrs. Sheran Fernando", table: null, rsvpBy: "December 4, 2026" },
 ];
 
 const TABLE_LABELS = ["C", "R", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18"];

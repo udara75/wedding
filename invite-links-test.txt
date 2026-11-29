@@ -5,7 +5,7 @@ Offset n = 42  |  Example: ?guest_0xacf=udara-kavinda
 Check each link, then send the matching one to that guest.
 
 Base site: https://udara75.github.io/wedding/
-Total guests: 139
+Total guests: 144
 
 ================== COUPLE ==================
 
@@ -1004,4 +1004,39 @@ Total guests: 139
    Code: 0xfaa
    Slug: vimarshana
    Link: https://udara75.github.io/wedding/?guest_0xfaa=vimarshana
+   [ ] Checked   [ ] Sent
+
+140. Mr. & Mrs. Ranjith Aberathne
+   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Code: 0xfab
+   Slug: ranjith-aberathne
+   Link: https://udara75.github.io/wedding/?guest_0xfab=ranjith-aberathne
+   [ ] Checked   [ ] Sent
+
+141. Mr. & Mrs. Upali Bandara
+   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Code: 0xfac
+   Slug: upali-bandara
+   Link: https://udara75.github.io/wedding/?guest_0xfac=upali-bandara
+   [ ] Checked   [ ] Sent
+
+142. Mr. & Mrs. Upali Ariyawansha
+   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Code: 0xfad
+   Slug: upali-ariyawansha
+   Link: https://udara75.github.io/wedding/?guest_0xfad=upali-ariyawansha
+   [ ] Checked   [ ] Sent
+
+143. Mr. & Mrs. Shammi Fernando
+   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Code: 0xfae
+   Slug: shammi-fernando
+   Link: https://udara75.github.io/wedding/?guest_0xfae=shammi-fernando
+   [ ] Checked   [ ] Sent
+
+144. Mr. & Mrs. Sheran Fernando
+   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Code: 0xfaf
+   Slug: sheran-fernando
+   Link: https://udara75.github.io/wedding/?guest_0xfaf=sheran-fernando
    [ ] Checked   [ ] Sent

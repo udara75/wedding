@@ -153,6 +153,11 @@ const INVITEES = [
   { id: "guest_0xefe", name: "Mrs. Nilanthi" },
   { id: "guest_0xeff", name: "Mr. & Mrs. Viraj" },
   { id: "guest_0xfaa", name: "Dr. Vimarshana" },
+  { id: "guest_0xfab", name: "Mr. & Mrs. Ranjith Aberathne" },
+  { id: "guest_0xfac", name: "Mr. & Mrs. Upali Bandara" },
+  { id: "guest_0xfad", name: "Mr. & Mrs. Upali Ariyawansha" },
+  { id: "guest_0xfae", name: "Mr. & Mrs. Shammi Fernando" },
+  { id: "guest_0xfaf", name: "Mr. & Mrs. Sheran Fernando" },
 ];
 
 const HEADERS = [
