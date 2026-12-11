@@ -167,6 +167,7 @@ function renderSeating(guest) {
 
 const DEFAULT_RSVP_BY = "November 20, 2026";
 const rsvpDeadlineDate = document.getElementById("rsvpDeadlineDate");
+const rsvpDeadlineSection = document.querySelector(".rsvp-deadline");
 
 function personalizeInvitation() {
   currentGuest = getGuestFromUrl();
@@ -180,7 +181,9 @@ function personalizeInvitation() {
     if (nameInput && !nameInput.value) nameInput.value = currentGuest.name;
   }
 
-  if (rsvpDeadlineDate) {
+  const hideRsvpDate = !!(currentGuest && currentGuest.hideRsvpBy);
+  if (rsvpDeadlineSection) rsvpDeadlineSection.hidden = hideRsvpDate;
+  if (rsvpDeadlineDate && !hideRsvpDate) {
     rsvpDeadlineDate.textContent =
       (currentGuest && currentGuest.rsvpBy) || DEFAULT_RSVP_BY;
   }
