@@ -139,19 +139,25 @@ SEATING_HIDE_KEYS = {
 }
 
 
-def normalize_rsvp_by(raw):
-    """Optional custom RSVP deadline text, e.g. Dec 1 → December 1, 2026.
-    Use none/hide/off to hide RSVP entirely (name still shows).
-    Use noseat/no table to hide the seating / table number block."""
+RSVP_HIDE_KEYS = {"none", "hide", "off", "no", "no date", "nodate", "-"}
+
+
+def normalize_option_token(raw):
+    """Return RSVP_HIDE, SEATING_HIDE, a date string, or None for one option token."""
     if raw is None:
         return None
     s = re.sub(r"\s+", " ", str(raw)).strip()
     if not s or s in {"_", ""}:
         return None
     key = s.lower().replace(",", "").replace(".", "")
-    if key in SEATING_HIDE_KEYS:
+    # Re-normalize key without commas already stripped — seating keys may have spaces
+    key_spaced = s.lower().replace(",", "").replace(".", "").strip()
+    key_spaced = re.sub(r"\s+", " ", key_spaced)
+    if key_spaced in SEATING_HIDE_KEYS or key_spaced.replace(" ", "") in {
+        k.replace(" ", "") for k in SEATING_HIDE_KEYS
+    }:
         return SEATING_HIDE
-    if key in {"none", "hide", "off", "no", "no date", "nodate", "-"}:
+    if key_spaced in RSVP_HIDE_KEYS:
         return RSVP_HIDE
     aliases = {
         "dec 1": "December 1, 2026",
@@ -173,9 +179,43 @@ def normalize_rsvp_by(raw):
         "november 20": "November 20, 2026",
         "november 20 2026": "November 20, 2026",
     }
-    if key in aliases:
-        return aliases[key]
+    if key_spaced in aliases:
+        return aliases[key_spaced]
     return s
+
+
+def normalize_rsvp_field(raw):
+    """Parse 3rd field: date, none, noseat, or combined 'none, noseat'."""
+    if raw is None:
+        return None, False, False
+    s = re.sub(r"\s+", " ", str(raw)).strip()
+    if not s or s in {"_", ""}:
+        return None, False, False
+
+    hide_rsvp = False
+    hide_seating = False
+    date_val = None
+
+    # Allow "none, noseat" / "noseat + none"
+    tokens = re.split(r"\s*[,+/&]\s*", s)
+    if len(tokens) == 1 and (" " in s) and any(
+        k in s.lower() for k in ("none", "noseat", "no seat", "no table")
+    ):
+        # e.g. "none noseat"
+        rough = re.split(r"\s+", s)
+        if len(rough) > 1:
+            tokens = rough
+
+    for tok in tokens:
+        val = normalize_option_token(tok)
+        if val == RSVP_HIDE:
+            hide_rsvp = True
+        elif val == SEATING_HIDE:
+            hide_seating = True
+        elif val:
+            date_val = val
+
+    return date_val, hide_rsvp, hide_seating
 
 
 def parse_line(line: str):
@@ -183,14 +223,15 @@ def parse_line(line: str):
     if not line or line.startswith("#") or is_separator(line):
         return None
 
-    section, seat, rsvp_by = None, None, None
+    section, seat = None, None
+    rsvp_by, hide_rsvp, hide_seating = None, False, False
     if "|" in line:
         parts = [p.strip() for p in line.split("|")]
         name_part = parts[0]
         if len(parts) > 1:
             section, seat = parse_assignment(parts[1])
         if len(parts) > 2:
-            rsvp_by = normalize_rsvp_by(parts[2])
+            rsvp_by, hide_rsvp, hide_seating = normalize_rsvp_field(parts[2])
     else:
         name_part = line
 
@@ -205,7 +246,7 @@ def parse_line(line: str):
     if not name_part:
         return None
 
-    return fix_title(name_part), section, seat, file_num, rsvp_by
+    return fix_title(name_part), section, seat, file_num, rsvp_by, hide_rsvp, hide_seating
 
 
 def section_label(section):
@@ -259,7 +300,7 @@ for i, line in enumerate(lines):
     parsed = parse_line(line)
     if not parsed:
         continue
-    name, section, seat, file_num, rsvp_by = parsed
+    name, section, seat, file_num, rsvp_by, hide_rsvp, hide_seating = parsed
     name_key = re.sub(r"\s+", " ", name).strip().lower()
     if name_key in seen_names:
         continue
@@ -271,10 +312,6 @@ for i, line in enumerate(lines):
     if gid in seen_ids:
         gid = f"{gid}-{i + 1}"
     seen_ids[gid] = True
-    hide_rsvp = rsvp_by == RSVP_HIDE
-    hide_seating = rsvp_by == SEATING_HIDE
-    if hide_rsvp or hide_seating:
-        rsvp_by = None
     # Additional (END) default RSVP Nov 30 unless custom date or explicitly hidden
     if rsvp_by is None and section == "END" and not hide_rsvp:
         rsvp_by = "November 30, 2026"
@@ -398,7 +435,8 @@ out_lines = [
     "# Format: 1. Guest Name | TableCode",
     "# Optional RSVP date: 51. Name | 6 | December 1, 2026",
     "# Hide RSVP (name only): 145. Name | END | none",
-    "# Hide table/seating block: 148. Name | END | noseat",
+    "# Hide table/seating: 148. Name | END | noseat",
+    "# Hide both: 148. Name | END | none, noseat",
     "# Codes: C = Couple, R = Reserved, 1–18 = guest tables",
     "# NA = Not attending but invite | END = Additional (RSVP Nov 30) | END:6 = Additional + Table 6",
     "# List numbers are FIXED (guest-numbers.json). Do not renumber by hand.",
@@ -415,10 +453,13 @@ for g in guests:
         current_section = g["section"]
     tag = file_table_tag(g["section"], g["seat"])
     # Don't rewrite END's default Nov 30 into the file (it's implied)
+    flags = []
     if g.get("hide_rsvp"):
-        rsvp_out = "none"
-    elif g.get("hide_seating"):
-        rsvp_out = "noseat"
+        flags.append("none")
+    if g.get("hide_seating"):
+        flags.append("noseat")
+    if flags:
+        rsvp_out = ", ".join(flags)
     else:
         rsvp_out = g.get("rsvp_by")
         if rsvp_out == "November 30, 2026" and g["section"] == "END":

@@ -375,14 +375,14 @@ Total guests: 148
    [ ] Checked   [ ] Sent
 
 51. Mr. Aruna Edirimanne
-   Seat: Table 6 (RSVP by November 30, 2026)
+   Seat: Table 6 (RSVP by 2026)
    Code: 0xcdc
    Slug: aruna-edirimanne
    Link: https://udara75.github.io/wedding/?guest_0xcdc=aruna-edirimanne
    [ ] Checked   [ ] Sent
 
 52. Mr. Lakshitha Konara
-   Seat: Table 6 (RSVP by November 30, 2026)
+   Seat: Table 6 (RSVP by 2026)
    Code: 0xcdd
    Slug: lakshitha-konara
    Link: https://udara75.github.io/wedding/?guest_0xcdd=lakshitha-konara
@@ -958,84 +958,84 @@ Total guests: 148
    [ ] Checked   [ ] Sent
 
 133. Mrs. Erandi Arsakularathne and Son
-   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Seat: Additional · RSVP by 2026 · Table TBD
    Code: 0xefa
    Slug: erandi-arsakularathne-and-son
    Link: https://udara75.github.io/wedding/?guest_0xefa=erandi-arsakularathne-and-son
    [ ] Checked   [ ] Sent
 
 134. Mr. Ashen Lahiru
-   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Seat: Additional · RSVP by 2026 · Table TBD
    Code: 0xefb
    Slug: ashen-lahiru
    Link: https://udara75.github.io/wedding/?guest_0xefb=ashen-lahiru
    [ ] Checked   [ ] Sent
 
 135. Mr. Tharindu Dilshan
-   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Seat: Additional · RSVP by 2026 · Table TBD
    Code: 0xefc
    Slug: tharindu-dilshan
    Link: https://udara75.github.io/wedding/?guest_0xefc=tharindu-dilshan
    [ ] Checked   [ ] Sent
 
 136. Mr. Rashan Perera and Family
-   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Seat: Additional · RSVP by 2026 · Table TBD
    Code: 0xefd
    Slug: rashan-perera-and-family
    Link: https://udara75.github.io/wedding/?guest_0xefd=rashan-perera-and-family
    [ ] Checked   [ ] Sent
 
 137. Mrs. Nilanthi
-   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Seat: Additional · RSVP by 2026 · Table TBD
    Code: 0xefe
    Slug: nilanthi
    Link: https://udara75.github.io/wedding/?guest_0xefe=nilanthi
    [ ] Checked   [ ] Sent
 
 138. Mr. & Mrs. Viraj
-   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Seat: Additional · RSVP by 2026 · Table TBD
    Code: 0xeff
    Slug: viraj
    Link: https://udara75.github.io/wedding/?guest_0xeff=viraj
    [ ] Checked   [ ] Sent
 
 139. Dr. Vimarshana
-   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Seat: Additional · RSVP by 2026 · Table TBD
    Code: 0xfaa
    Slug: vimarshana
    Link: https://udara75.github.io/wedding/?guest_0xfaa=vimarshana
    [ ] Checked   [ ] Sent
 
 140. Mr. & Mrs. Ranjith Aberathne
-   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Seat: Additional · RSVP by 2026 · Table TBD
    Code: 0xfab
    Slug: ranjith-aberathne
    Link: https://udara75.github.io/wedding/?guest_0xfab=ranjith-aberathne
    [ ] Checked   [ ] Sent
 
 141. Mr. & Mrs. Upali Bandara
-   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Seat: Additional · RSVP by 2026 · Table TBD
    Code: 0xfac
    Slug: upali-bandara
    Link: https://udara75.github.io/wedding/?guest_0xfac=upali-bandara
    [ ] Checked   [ ] Sent
 
 142. Mr. & Mrs. Upali Ariyawansha
-   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Seat: Additional · RSVP by 2026 · Table TBD
    Code: 0xfad
    Slug: upali-ariyawansha
    Link: https://udara75.github.io/wedding/?guest_0xfad=upali-ariyawansha
    [ ] Checked   [ ] Sent
 
 143. Mr. & Mrs. Shammi Fernando
-   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Seat: Additional · RSVP by 2026 · Table TBD
    Code: 0xfae
    Slug: shammi-fernando
    Link: https://udara75.github.io/wedding/?guest_0xfae=shammi-fernando
    [ ] Checked   [ ] Sent
 
 144. Mr. & Mrs. Sheran Fernando
-   Seat: Additional · RSVP by December 4, 2026 · Table TBD
+   Seat: Additional · RSVP by 2026 · Table TBD
    Code: 0xfaf
    Slug: sheran-fernando
    Link: https://udara75.github.io/wedding/?guest_0xfaf=sheran-fernando
@@ -1063,7 +1063,7 @@ Total guests: 148
    [ ] Checked   [ ] Sent
 
 148. Fr. Dimuthu Fonseka
-   Seat: Additional · table hidden · RSVP by November 30, 2026
+   Seat: Additional · table hidden · no RSVP
    Code: 0xfbd
    Slug: dimuthu-fonseka
    Link: https://udara75.github.io/wedding/?guest_0xfbd=dimuthu-fonseka

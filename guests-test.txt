@@ -1,7 +1,8 @@
 # Format: 1. Guest Name | TableCode
 # Optional RSVP date: 51. Name | 6 | December 1, 2026
 # Hide RSVP (name only): 145. Name | END | none
-# Hide table/seating block: 148. Name | END | noseat
+# Hide table/seating: 148. Name | END | noseat
+# Hide both: 148. Name | END | none, noseat
 # Codes: C = Couple, R = Reserved, 1–18 = guest tables
 # NA = Not attending but invite | END = Additional (RSVP Nov 30) | END:6 = Additional + Table 6
 # List numbers are FIXED (guest-numbers.json). Do not renumber by hand.
@@ -68,8 +69,8 @@
 48. Mr. Dhanuka Sankalpa | 6
 49. Mr. Santhushta Kariyawasam | 6
 50. Mr. Supun Dassanayake | 6
-51. Mr. Aruna Edirimanne | 6 | November 30, 2026
-52. Mr. Lakshitha Konara | 6 | November 30, 2026
+51. Mr. Aruna Edirimanne | 6 | 2026
+52. Mr. Lakshitha Konara | 6 | 2026
 
 ------------------ Unassigned ------------------
 53. Dr. Sachith Nishshanka
@@ -156,19 +157,19 @@
 
 ------------------ Additional ------------------
 132. Mrs. Weranga Kaweesha | END
-133. Mrs. Erandi Arsakularathne and Son | END | December 4, 2026
-134. Mr. Ashen Lahiru | END | December 4, 2026
-135. Mr. Tharindu Dilshan | END | December 4, 2026
-136. Mr. Rashan Perera and Family | END | December 4, 2026
-137. Mrs. Nilanthi | END | December 4, 2026
-138. Mr. & Mrs. Viraj | END | December 4, 2026
-139. Dr. Vimarshana | END | December 4, 2026
-140. Mr. & Mrs. Ranjith Aberathne | END | December 4, 2026
-141. Mr. & Mrs. Upali Bandara | END | December 4, 2026
-142. Mr. & Mrs. Upali Ariyawansha | END | December 4, 2026
-143. Mr. & Mrs. Shammi Fernando | END | December 4, 2026
-144. Mr. & Mrs. Sheran Fernando | END | December 4, 2026
+133. Mrs. Erandi Arsakularathne and Son | END | 2026
+134. Mr. Ashen Lahiru | END | 2026
+135. Mr. Tharindu Dilshan | END | 2026
+136. Mr. Rashan Perera and Family | END | 2026
+137. Mrs. Nilanthi | END | 2026
+138. Mr. & Mrs. Viraj | END | 2026
+139. Dr. Vimarshana | END | 2026
+140. Mr. & Mrs. Ranjith Aberathne | END | 2026
+141. Mr. & Mrs. Upali Bandara | END | 2026
+142. Mr. & Mrs. Upali Ariyawansha | END | 2026
+143. Mr. & Mrs. Shammi Fernando | END | 2026
+144. Mr. & Mrs. Sheran Fernando | END | 2026
 145. Mr. Charuka Rathnamalala | END | none
 146. Mr. Lalantha Jayasinghe | END | none
 147. Mr. Dineru Disanayake | END | none
-148. Fr. Dimuthu Fonseka | END | noseat
+148. Fr. Dimuthu Fonseka | END | none, noseat
