@@ -5,7 +5,7 @@ Offset n = 42  |  Example: ?guest_0xacf=udara-kavinda
 Check each link, then send the matching one to that guest.
 
 Base site: https://udara75.github.io/wedding/
-Total guests: 144
+Total guests: 148
 
 ================== COUPLE ==================
 
@@ -1039,4 +1039,32 @@ Total guests: 144
    Code: 0xfaf
    Slug: sheran-fernando
    Link: https://udara75.github.io/wedding/?guest_0xfaf=sheran-fernando
+   [ ] Checked   [ ] Sent
+
+145. Mr. Charuka Rathnamalala
+   Seat: Additional · no RSVP · Table TBD
+   Code: 0xfba
+   Slug: charuka-rathnamalala
+   Link: https://udara75.github.io/wedding/?guest_0xfba=charuka-rathnamalala
+   [ ] Checked   [ ] Sent
+
+146. Mr. Lalantha Jayasinghe
+   Seat: Additional · no RSVP · Table TBD
+   Code: 0xfbb
+   Slug: lalantha-jayasinghe
+   Link: https://udara75.github.io/wedding/?guest_0xfbb=lalantha-jayasinghe
+   [ ] Checked   [ ] Sent
+
+147. Mr. Dineru Disanayake
+   Seat: Additional · no RSVP · Table TBD
+   Code: 0xfbc
+   Slug: dineru-disanayake
+   Link: https://udara75.github.io/wedding/?guest_0xfbc=dineru-disanayake
+   [ ] Checked   [ ] Sent
+
+148. Fr. Dimuthu Fonseka
+   Seat: Additional · table hidden · RSVP by November 30, 2026
+   Code: 0xfbd
+   Slug: dimuthu-fonseka
+   Link: https://udara75.github.io/wedding/?guest_0xfbd=dimuthu-fonseka
    [ ] Checked   [ ] Sent

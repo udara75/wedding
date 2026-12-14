@@ -128,8 +128,8 @@ function canViewSeatingChart(guest) {
 function renderSeating(guest) {
   if (!seatingSection) return;
 
-  // No personalized guest — hide seating
-  if (!guest) {
+  // No personalized guest, or guest flagged to hide table/seating
+  if (!guest || guest.hideSeating) {
     seatingSection.hidden = true;
     seatingSection.classList.remove("is-locked");
     if (seatingPlan) seatingPlan.hidden = true;
