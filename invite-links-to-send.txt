@@ -1062,7 +1062,7 @@ Total guests: 148
    Link: https://udara75.github.io/wedding/?guest_0xfbc=dineru-disanayake
    [ ] Checked   [ ] Sent
 
-148. Fr. Dimuthu Fonseka
+148. Rev. Fr. Dimuthu Fonseka
    Seat: Additional · table hidden · no RSVP
    Code: 0xfbd
    Slug: dimuthu-fonseka

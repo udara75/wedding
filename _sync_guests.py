@@ -62,12 +62,14 @@ def slot_from_letter_hex(code):
 def fix_title(name: str) -> str:
     name = re.sub(r"\s+", " ", name).strip()
     name = re.sub(r"^(Mr)\.?\s*&\s*(Mrs)\.?\s+", r"Mr. & Mrs. ", name, flags=re.I)
+    name = re.sub(r"^(Rev)\.?\s+(Fr)\.?\s+", r"Rev. Fr. ", name, flags=re.I)
     name = re.sub(r"^(Dr)\.?\s+", r"Dr. ", name, flags=re.I)
     name = re.sub(r"^(Fr)\.?\s+", r"Fr. ", name, flags=re.I)
     name = re.sub(r"^(Rev)\.?\s+", r"Rev. ", name, flags=re.I)
     name = re.sub(r"^(Mr)\.?\s+", r"Mr. ", name, flags=re.I)
     name = re.sub(r"^(Miss)\.?\s+", r"Miss. ", name, flags=re.I)
     name = re.sub(r"^(Mrs)\.?\s+", r"Mrs. ", name, flags=re.I)
+    name = re.sub(r"^rev\. fr\.", "Rev. Fr.", name, flags=re.I)
     name = re.sub(r"^dr\.", "Dr.", name, flags=re.I)
     name = re.sub(r"^fr\.", "Fr.", name, flags=re.I)
     name = re.sub(r"^rev\.", "Rev.", name, flags=re.I)
@@ -80,7 +82,7 @@ def fix_title(name: str) -> str:
 
 def to_id(n: str) -> str:
     n = re.sub(
-        r"^(dr|fr|rev|mr\.?\s*&\s*mrs\.?|mr|mrs|miss|ms)\.?\s+",
+        r"^(rev\.?\s+fr\.?|dr|fr|rev|mr\.?\s*&\s*mrs\.?|mr|mrs|miss|ms)\.?\s+",
         "",
         n,
         flags=re.I,

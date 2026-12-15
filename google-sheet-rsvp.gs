@@ -161,7 +161,7 @@ const INVITEES = [
   { id: "guest_0xfba", name: "Mr. Charuka Rathnamalala" },
   { id: "guest_0xfbb", name: "Mr. Lalantha Jayasinghe" },
   { id: "guest_0xfbc", name: "Mr. Dineru Disanayake" },
-  { id: "guest_0xfbd", name: "Fr. Dimuthu Fonseka" },
+  { id: "guest_0xfbd", name: "Rev. Fr. Dimuthu Fonseka" },
 ];
 
 const HEADERS = [
